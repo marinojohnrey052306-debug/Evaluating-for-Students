@@ -28,7 +28,7 @@ Technologies Used:
 
 "Live Demo" (https://marinojohnrey052306-debug.github.io/Evaluating-for-Students/)
 
-"GitHub Repository" (https://github.com/marinojohnrey052306-debug/EduEval)
+"GitHub Repository" (https://github.com/marinojohnrey052306-debug/Evaluating-for-Students.git)
 
 ## Skills
 
