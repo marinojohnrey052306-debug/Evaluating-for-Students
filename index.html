@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduEval - Class Evaluation Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <div class="logo">🎓 EduEval - Class Evaluation Portal</div>
+    <div id="nav-user-controls" style="display: none;">
+      <button class="btn btn-outline" onclick="logoutAdmin()">Logout</button>
+    </div>
+  </nav>
+
+  <!-- Main Container -->
+  <div class="container">
+    
+    <!-- 1. TEACHER LOGIN SCREEN -->
+    <section id="login-section" class="page-section active">
+      <div class="card auth-card">
+        <h2 style="margin-bottom: 0.5rem;">Teacher Access Login</h2>
+        <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 1.5rem;">Enter password to manage class sections and edit student evaluations.</p>
+
+        <div id="login-alert" class="alert-msg alert-error">Incorrect Password!</div>
+
+        <form id="login-form">
+          <div class="form-group" style="margin-bottom: 1.25rem;">
+            <label for="admin-pass" style="text-align: left;">Teacher Password</label>
+            <input type="password" id="admin-pass" placeholder="Password (default: admin)" required>
+          </div>
+          <button type="submit" class="btn" style="width: 100%;">Login to Dashboard</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 2. TEACHER DASHBOARD -->
+    <section id="dashboard-section" class="page-section">
+      
+      <div class="card">
+        <div class="section-header-flex">
+          <div>
+            <h2>Class Sections & Rate Evaluation</h2>
+            <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 0.25rem;">
+              Passing Grade threshold: <strong>75%</strong>. Direktang pwedeng baguhin ang mga score sa talahanayan.
+            </p>
+          </div>
+          <button class="btn btn-export" onclick="exportToCSV()">📥 Export All CSV</button>
+        </div>
+
+        <!-- Dynamic Container for Existing Sections -->
+        <div id="sections-wrapper"></div>
+
+        <!-- 3. CREATE NEW SECTION FORM (SA BABA) -->
+        <div class="create-section-card">
+          <h3 style="margin-bottom: 0.5rem; color: #60a5fa;">➕ Create New Class Section</h3>
+          <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 1rem;">
+            Pumili ng Course, Year Level, at Section upang magdagdag ng panibagong klase sa dashboard.
+          </p>
+
+          <form id="create-section-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="new-course">Select Course</label>
+                <select id="new-course" required>
+                  <option value="BSIT">BSIT</option>
+                  <option value="BSOA">BSOA</option>
+                  <option value="BAT">BAT</option>
+                  <option value="BSBA">BSBA</option>
+                  <option value="BSHM">BSHM</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="new-year">Select Year Level</label>
+                <select id="new-year" required>
+                  <option value="1">1st Year (1)</option>
+                  <option value="2">2nd Year (2)</option>
+                  <option value="3">3rd Year (3)</option>
+                  <option value="4">4th Year (4)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="new-section">Select Section</label>
+                <select id="new-section" required>
+                  <option value="A">Section A</option>
+                  <option value="B">Section B</option>
+                  <option value="C">Section C</option>
+                  <option value="D">Section D</option>
+                  <option value="E">Section E</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-success" style="width: 100%; font-size: 0.95rem;">
+              Create Section
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+  </html>
