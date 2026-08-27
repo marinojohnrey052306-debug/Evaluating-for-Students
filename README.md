@@ -26,9 +26,9 @@ Technologies Used:
 - CSS
 - JavaScript
 
-"Live Demo" (https://your-username.github.io/EduEval/)
+"Live Demo" (https://marinojohnrey052306-debug.github.io/Evaluating-for-Students/)
 
-"GitHub Repository" (https://github.com/your-username/EduEval)
+"GitHub Repository" (https://github.com/marinojohnrey052306-debug/EduEval)
 
 ## Skills
 
